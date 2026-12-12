@@ -7,7 +7,7 @@ I don't stop at "it works". I compare models, stress-test them, and dig into whe
 Python · C++ · SQL · HTML · CSS · JavaScript · PyTorch · scikit-learn · Hugging Face Transformers · Streamlit
 
 ### 📌 Projects
-- **[Indoor Autonomous Robot](https://github.com/av0422/indoor-autonomous-robot)** *(2-person project)*
+- **[Indoor Autonomous Robot](https://github.com/av0422/indoor-autonomous-robot)** 
   Simulated indoor robot in ROS 2 (Jazzy) + Gazebo + Nav2. I built the perception module:
   a Gazebo-labelled dataset, a fine-tuned YOLO11n detector with eval scripts, and depth projection of detections into the Nav2 costmap.
   The camera catches low obstacles that the 2D LiDAR misses.
